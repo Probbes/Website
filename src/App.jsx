@@ -7,6 +7,7 @@ import { Portfolio } from "./Pages/Portfolio/Portfolio";
 import { Contact } from "./Pages/Contact";
 import { Particles } from "./Pages/Particles";
 import { ARApp } from "./AR/ARApp";
+import { MathsAnim } from "./Pages/MathsAnim";
 
 import { LangContext } from "./LangContext"
 
@@ -45,6 +46,8 @@ function App() {
             <Route path="/Contact" element={<Contact />} />
             <Route path="/Particles" element={<Particles />} />
             <Route path="/ARApp" element={<ARApp />} />
+            <Route path="/MathsAnim" element={<MathsAnim />} />
+
           </Routes>
         </HashRouter>
       </ThemeProvider>
